@@ -1,0 +1,13 @@
+//ESTE SOFTWARE É APENAS UM TEMPLATE SE VOCÊ O COMPROU, O QUE PROVAVELMENTE FEZ, JÁ QUE TEM ACESSO A ESSE CÓDIGO, VOCÊ TEM TOTAL DIREITO A ALTERAR TUDO PARA CRIAR UM SEU PRÓPRIO, USANDO I.A, OU MANUALMENTE, SE DIVIRTA!!
+
+(function(require, requireNative, loadScript, exports, console, privates, apiBridge, bindingUtil, getInternalApi, $Array, $Function, $JSON, $Object, $RegExp, $String, $Error, $Promise) {'use strict';
+
+const getSetIconHandler = require('setIcon').getSetIconHandler;
+
+apiBridge.registerCustomHook(function(bindingsAPI) {
+  const apiFunctions = bindingsAPI.apiFunctions;
+
+  apiFunctions.setHandleRequest('setIcon', getSetIconHandler('action.setIcon'));
+});
+
+})
